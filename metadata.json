@@ -1,0 +1,5 @@
+{
+  "name": "VisoVoice",
+  "description": "An AI-powered tool that converts visuals like charts and diagrams into interactive audio walkthroughs, making complex information accessible for blind and visually impaired students.",
+  "requestFramePermissions": []
+}
